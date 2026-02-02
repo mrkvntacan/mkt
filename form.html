@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Student Registration</title>
+    <!-- Modern Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Rajdhani:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">MKT.dev</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="bio.html">About Me</a></li>
+                <li><a href="form.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="container">
+        <!-- Form Container -->
+        <form action="#" method="post" autocomplete="on" target="_self">
+            <h1
+                style="font-family: 'Inter', sans-serif; font-weight: 700; color: var(--text-primary); text-align: center; margin-bottom: 2rem;">
+                Contact Form</h1>
+
+            <!-- Personal Information Section -->
+            <fieldset class="modern-panel">
+                <legend>Personal Information</legend>
+
+                <div class="input-group">
+                    <label for="fullname">Full Name (Required):</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="John Doe" required maxlength="50"
+                        class="input-focus-effect">
+                </div>
+
+                <div class="input-group">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required class="input-focus-effect">
+                </div>
+
+                <label for="age">Age (Number):</label>
+                <!-- Attributes: min, max, placeholder -->
+                <input type="number" id="age" name="age" min="16" max="99" placeholder="18">
+
+                <label>Gender:</label>
+                <div class="radio-group">
+                    <!-- Attribute: checked -->
+                    <div>
+                        <input type="radio" id="male" name="gender" value="male" checked>
+                        <label for="male">Male</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- Account Details Section -->
+            <fieldset class="modern-panel">
+                <legend>Account Details</legend>
+
+                <div class="input-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="student@university.edu" required
+                        class="input-focus-effect">
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required placeholder="Min 8 characters"
+                        class="input-focus-effect">
+                </div>
+
+            </fieldset>
+
+            <!-- Preferences Section -->
+            <fieldset class="modern-panel">
+                <legend>Preferences & Settings</legend>
+
+                <label for="program">Select Program:</label>
+                <select id="program" name="program" required>
+                    <option value="" disabled selected>-- Select a Program --</option>
+                    <option value="cs">Computer Science</option>
+                    <option value="eng">Engineering</option>
+                    <option value="arts">Information Technology</option>
+                    <option value="bus">Business Administration</option>
+                </select>
+
+                <label for="theme">Preferred Profile Theme Color:</label>
+                <input type="color" id="theme" name="theme" value="#6a1b9a">
+
+                <label for="experience">Prior Experience Level (Range):</label>
+                <input type="range" id="experience" name="experience" min="0" max="10">
+
+                <label>Areas of Interest:</label>
+                <div class="checkbox-group">
+                    <div>
+                        <input type="checkbox" id="sports" name="interest" value="sports">
+                        <label for="sports">Sports</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="music" name="interest" value="music">
+                        <label for="music">Music</label>
+                    </div>
+                    <div>
+            </fieldset>
+
+            <!-- File Upload Section -->
+            <fieldset class="modern-panel">
+                <legend>Documents</legend>
+                <label for="transcript">Upload Transcript:</label>
+                <input type="file" id="transcript" name="transcript">
+            </fieldset>
+
+            <!-- Feedback Section -->
+            <fieldset class="modern-panel">
+                <legend>Feedback</legend>
+                <label for="comments">Additional Comments:</label>
+                <textarea id="comments" name="comments" rows="4" cols="50"
+                    placeholder="Type your message here..."></textarea>
+            </fieldset>
+
+            <!-- Submission Buttons -->
+            <div class="button-group">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Clear Form">
+            </div>
+
+        </form>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 MKT. All rights reserved.</p>
+                <p><small>Designed with passion.</small></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
